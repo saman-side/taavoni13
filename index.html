@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>اطلاعات تماس</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --text:#e6eef8;
+      --muted:#a9b3c7;
+      --radius:14px;
+      font-family: "Tahoma","Vazir",sans-serif;
+    }
+    html,body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#071022 120%);
+      color:var(--text);
+    }
+    .wrap{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+      box-sizing:border-box;
+    }
+    .card{
+      width:100%;
+      max-width:420px;
+      background:rgba(255,255,255,0.02);
+      border:1px solid rgba(255,255,255,0.05);
+      border-radius:var(--radius);
+      padding:20px;
+      box-sizing:border-box;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+    h1{
+      margin:0 0 8px;
+      font-size:16px;
+      color:var(--muted);
+      font-weight:600;
+    }
+    .address{
+      margin-bottom:16px;
+      font-size:15px;
+      line-height:1.5;
+    }
+    .phones, .links{
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      margin-bottom:18px;
+    }
+    a.btn{
+      text-decoration:none;
+      padding:10px 12px;
+      background:rgba(255,255,255,0.03);
+      border:1px solid rgba(255,255,255,0.05);
+      border-radius:10px;
+      color:var(--text);
+      font-size:15px;
+      font-weight:500;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+
+      <h1>آدرس</h1>
+      <div class="address">
+        خیابان خزانه بخارائی شمالی ، نبش کوچه شهید زارعی پلاک 465
+      </div>
+
+      <div class="phones">
+        <a class="btn" href="tel:+982155185540">شماره تماس تلفن ثابت</a>
+        <a class="btn" href="tel:+989122794495">شماره تماس همراه</a>
+      </div>
+
+      <div class="links">
+        <a class="btn" href="https://neshan.org/maps/search/35.65326493793677,51.421410529646096#c35.653-51.422-21z-0p" target="_blank">
+          لوکیشن نشان
+        </a>
+        <a class="btn" href="https://maps.app.goo.gl/oaJtPSGoZiB4y4sc6" target="_blank">
+          لوکیشن گوگل
+        </a>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
